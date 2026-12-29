@@ -1,7 +1,7 @@
 <div align="center">
 
 # ✦ Afterglow ✦
-### A cinematic home for your next story
+### A cinematic home for your next storys
 
 Browse a fictional film and series catalog, find a title by genre, and keep a personal watchlist that follows your account.
 
